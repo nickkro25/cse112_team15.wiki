@@ -74,6 +74,3 @@ To pass Jest, you must pass **all test cases**, have **80%** of branching logic 
 
 [[https://github.com/Anshul-Birla/cse110-w21-group28/blob/meeting_notes/specs/pipeline/Flowchart.jpg]]
 
-### Pipeline Video:
-[Here is a link to the video](files/pipeline_vid.mp4)
-
