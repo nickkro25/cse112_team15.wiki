@@ -1,13 +1,6 @@
 ## Welcome to Team XV!
 
-## Our values are:
-* teamwork, collaboration
-* communication
-* accountability
-* **psychological safety**
-* equal distribution of work
-* productive meetings + productivity and positivity in general
-* Focus on growth and learning, learning from failure or mistakes throughout the project
+We are a group of UCSD students working towards the goal of creating a functional pomodoro timer. We are using a previous project as a base and developing our skills of working with an already established code base, as that is much more common in industry versus a blank slate application.
 
 ## Team Leaders:
 ### Matthew Jiang
