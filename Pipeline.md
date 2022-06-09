@@ -66,5 +66,5 @@ To pass Jest, you must pass **all test cases**, have **80%** of branching logic 
 
 ### Pipeline Image
 
-![Image of pipeline](https://user-images.githubusercontent.com/78565740/172745741-e5382c0a-bc5a-4c85-9b87-e71b57480d18.jpg)
+![Image of pipeline](https://user-images.githubusercontent.com/78565740/172747290-6307880e-497f-4466-942b-d8d04e6e01c2.jpg)
 
