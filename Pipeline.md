@@ -52,12 +52,6 @@ We are currently using the **Stylelint Standard** style guide for our linting ru
 
 [Link](https://stylelint.io/user-guide/rules/about) to the documentation
 
-## CodeFactor 
-**About**: CodeFactor is a code review tool that will automatically detect problematic code and critical issues. It is a tool that allows us to quickly figure out what aspects of our codebase may require some additional work. CodeFactor was mainly chosen due to its pricing (only free tool) and its ease of use within the Github workflow 
-
-CodeFactor automatically runs on any pull request to merge into main. It will fix stylistic errors automatically and commit the changes on your branch. Larger errors will show up on the "checks" portion of the pull request 
-
-[Link](https://www.codefactor.io/features) to CodeFactor 
 
 ## Jest 
 **From the Docs**: Jest is a delightful JavaScript Testing Framework with a focus on simplicity. It is a unit testing framework. Jest was chosen due to its widespread support, ease of use, and integrated testing (no need for different testing and assertion libraries). 
@@ -66,11 +60,11 @@ If you are just getting started with Jest, [here](https://www.youtube.com/watch?
 
 To run the tests locally, simply run `npm test`. If you would like to run the tests without generating a coverage report, run `npm run test-nc`. 
 
-To pass Jest, you must pass **all test cases**, have **80%** of branching logic in your code tested, **80%** of all functions tested, and can have only **10** statements left untested. 
+To pass Jest, you must pass **all test cases**, have **80%** of branching logic in your code tested, **80%** of all functions tested, and can have only **30** statements left untested. 
 
 [Link](https://jestjs.io/docs/en/getting-started) to documentation
 
 ### Pipeline Image
 
-[[https://github.com/Anshul-Birla/cse110-w21-group28/blob/meeting_notes/specs/pipeline/Flowchart.jpg]]
+![Image of pipeline](https://user-images.githubusercontent.com/78565740/172745741-e5382c0a-bc5a-4c85-9b87-e71b57480d18.jpg)
 
