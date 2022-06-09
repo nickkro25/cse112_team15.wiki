@@ -9,7 +9,7 @@ We are a group of UCSD students working towards the goal of creating a functiona
 ### Yizhou Wang
 **Github:** https://github.com/yiw008
 
-## Other Members:
+## Team Members:
 
 ### Joseph Christopher Priyanto
 **Github:** https://github.com/jcpriyanto
