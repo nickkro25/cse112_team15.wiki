@@ -74,9 +74,9 @@ Here you can view various statistics, such as the number of tasks completed, the
 
 ## Settings
 Here you can customize various features of the app.
-<p align="center">
-<img src="https://user-images.githubusercontent.com/74376151/172803968-c2ab23cc-0a42-44b1-8659-34d3bee73db0.png"/>
-</p>
+> <p align="center">
+> <img src="https://user-images.githubusercontent.com/74376151/172803968-c2ab23cc-0a42-44b1-8659-34d3bee73db0.png"/>
+> </p>
 
 > ### Timer length
 > You can choose a custom length for a work session, a short break session, and a long break session. Lengths must be between 1 and 99 minutes. 
